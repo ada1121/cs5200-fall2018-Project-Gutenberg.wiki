@@ -6,8 +6,8 @@ Compile
 3. Connect to RDS using MYSQL Workbench and update credentials in application.properties file.
    * Host: cs5200-fall2018-jin.cororwmtclst.us-east-2.rds.amazonaws.com
    * Database name: Project
-   * username: jin
-   * password: gauche19921225!
+   * username: -----
+   * password: ----- (contact for details)
 4. Run Cs5200Fall2018ProjectApplication.java as Spring Boot application. Tables are generated automatically in the backend. 
 5. Run "front" file by WebStorm or compile "front file" by   
   -npm install    
