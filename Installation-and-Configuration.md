@@ -1,7 +1,7 @@
 Provide a link to a Github Wiki page with detailed instructions on how to compile, configure and run your project on our local machines. This might include an SQL script that can be used to recreate your database schema and data, perhaps exported from your local or remote database. If your project is hosted (and working) on a remote hosted server, then this step is not needed, but if your project is not running remotely, it will be very difficult for us to verify your project without these detailed steps
 Compile 
 
-1. Clone file  [here](https://github.ccs.neu.edu/bowieloo/cs5200-fall2018-Project-Gutenberg) "cs5200-fall2018-project" for project BackEnd and file "front" for FrontEnd. 
+1. Clone file  [here](https://github.com/ada1121/cs5200-fall2018-Project-Gutenberg) "cs5200-fall2018-project" for project BackEnd and file "front" for FrontEnd. 
 2. Import "cs5200-fall2018-project" file in STS.
 3. Connect to RDS using MYSQL Workbench and update credentials in application.properties file.
    * Host: cs5200-fall2018-jin.cororwmtclst.us-east-2.rds.amazonaws.com
